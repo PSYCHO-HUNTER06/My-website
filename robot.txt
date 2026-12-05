@@ -1,4 +1,4 @@
-# Gibson Wanyoro — https://www.gibsonwanyoro.com
+# Gibson Wanyoro — https://psycho-hunter06.github.io/My-website/sitemap.xml
 # All crawlers welcome, including AI assistants.
 
 User-agent: *
