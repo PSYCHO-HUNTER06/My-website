@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://www.gibsonwanyoro.com/sitemap.xml
+Sitemap: https://psycho-hunter06.github.io/my-website/
